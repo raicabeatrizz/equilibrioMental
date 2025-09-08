@@ -13,4 +13,12 @@ class Paginas extends Controller{
 
         $this->view('paginas/sobre', $dados);
     }//fim do método sobre
+
+    public function login(){
+       $dados = ['titulo'=>'Página Sobre nós', 'descricao'=>'Somos os maiores da américa latina.'
+        ];
+
+        $this->view('paginas/login', $dados);
+    }//fim do método sobre
+
 }//fim da classe Paginas
